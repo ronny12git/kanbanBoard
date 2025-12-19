@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Simple Kanban Board</h1>
+        <div class="three-containers">
+            <div class="to-do-container" id="to-do-container">
+                <h2>To Do</h2>
+                <div class="task-list" style="color: navy;">
+                    <p draggable="true">Add create task functionality</p>
+                    <p draggable="true">Add delete task functionality</p>
+                    <p draggable="true">gym</p>
+                    <p draggable="true">reading</p>
+                    <p draggable="true">record song</p>
+                    <p draggable="true">working on project</p>
+                    <p draggable="true">writing</p>
+                    <p draggable="true">fixing bugs</p>
+                    <p draggable="true">google meet</p>
+                    <p draggable="true">attend zoom call</p>
+                    <p draggable="true">meditation</p>
+                    <p draggable="true">record song</p>
+                </div>
+            </div>
+            <div class="in-progress-container" id="in-progress-container">
+                <h2>In Progress</h2>
+                <div class="task-list"></div>
+            </div>
+            <div class="done-container" id="done-container">
+                <h2>Done</h2>
+                <div class="task-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
